@@ -1,4 +1,7 @@
 import React from "react";
+import Image from "next/image";
+import Header from "@/components/layout/Header";
+import { PROPERTYLISTINGSAMPLE } from "@/constants";
 
 interface CardProps {
   title: string;
@@ -9,7 +12,13 @@ interface CardProps {
 
 const Card: React.FC<CardProps> = ({ title, description, imageUrl, price }) => (
   <div className="bg-white rounded-lg shadow-md overflow-hidden">
-    <img src={imageUrl} alt={title} className="w-full h-48 object-cover" />
+    <Image
+      src={imageUrl}
+      alt={title}
+      className="w-full h-48 object-cover"
+      width={200}
+      height={200}
+    />
     <div className="p-4">
       <h2 className="text-lg font-semibold">{title}</h2>
       <p className="text-gray-600">{description}</p>
@@ -20,6 +29,7 @@ const Card: React.FC<CardProps> = ({ title, description, imageUrl, price }) => (
         </button>
       </div>
     </div>
+    <Header listings={PROPERTYLISTINGSAMPLE} />
   </div>
 );
 

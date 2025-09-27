@@ -1,4 +1,6 @@
 import { PropertyProps } from "@/interfaces";
+import { ImagesProp } from "@/interfaces";
+import { OptionsProp } from "@/interfaces";
 
 export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
   {
@@ -16,7 +18,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "3",
       occupants: "4-6",
     },
-    image: "https://example.com/image1.jpg",
+    image: "/assets/Image1.png",
+    icon: "/assets/apartment 1.png",
     discount: "",
   },
   {
@@ -34,7 +37,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "2",
       occupants: "5-7",
     },
-    image: "https://example.com/image2.jpg",
+    image: "/assets/image 11.png",
+    icon: "/assets/home 1.png",
     discount: "30",
   },
   {
@@ -52,7 +56,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "1",
       occupants: "2-3",
     },
-    image: "https://example.com/image3.jpg",
+    image: "/assets/image 2.png",
+    icon: "/assets/cabin 1.png",
     discount: "",
   },
   {
@@ -70,7 +75,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "2",
       occupants: "2-4",
     },
-    image: "https://example.com/image4.jpg",
+    image: "/assets/image 3.png",
+    icon: "/assets/castle-tower 1.png",
     discount: "15",
   },
   {
@@ -88,7 +94,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "2",
       occupants: "4-6",
     },
-    image: "https://example.com/image5.jpg",
+    image: "/assets/image 4.png",
+    icon: "/assets/cottage 1.png",
     discount: "20",
   },
   {
@@ -106,7 +113,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "4",
       occupants: "8-10",
     },
-    image: "https://example.com/image6.jpg",
+    image: "/assets/image 5.png",
+    icon: "/assets/farm 1-1.png",
     discount: "",
   },
   {
@@ -124,7 +132,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "3",
       occupants: "4-5",
     },
-    image: "https://example.com/image7.jpg",
+    image: "/assets/image 6.png",
+    icon: "/assets/farm 1.png",
     discount: "10",
   },
   {
@@ -142,7 +151,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "3",
       occupants: "5-6",
     },
-    image: "https://example.com/image8.jpg",
+    image: "/assets/image 8.png",
+    icon: "/assets/island (1) 1.png",
     discount: "25",
   },
   {
@@ -160,7 +170,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "1",
       occupants: "2-3",
     },
-    image: "https://example.com/image9.jpg",
+    image: "/assets/image 9.png",
+    icon: "/assets/key-chain 1.png",
     discount: "",
   },
   {
@@ -178,7 +189,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "2",
       occupants: "5-7",
     },
-    image: "https://example.com/image10.jpg",
+    image: "/assets/image 11.png",
+    icon: "/assets/living-room 1.png",
     discount: "40",
   },
   {
@@ -196,7 +208,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "4",
       occupants: "6-8",
     },
-    image: "https://example.com/image11.jpg",
+    image: "/assets/image 12.png",
+    icon: "/assets/apartment 1.png",
     discount: "50",
   },
   {
@@ -214,7 +227,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "3",
       occupants: "4-6",
     },
-    image: "https://example.com/image12.jpg",
+    image: "/assets/image 13.png",
+    icon: "/assets/mansion 1.png",
     discount: "",
   },
   {
@@ -232,8 +246,9 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "2",
       occupants: "2-4",
     },
-    image: "https://example.com/image13.jpg",
+    image: "/assets/image 15.png",
     discount: "35",
+    icon: "/assets/palm-tree 1.png",
   },
   {
     name: "Downtown Apartment",
@@ -250,7 +265,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "1",
       occupants: "2",
     },
-    image: "https://example.com/image14.jpg",
+    image: "/assets/image 16.png",
+    icon: "/assets/swimming-pool 1.png",
     discount: "",
   },
   {
@@ -268,7 +284,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "4",
       occupants: "6-8",
     },
-    image: "https://example.com/image15.jpg",
+    image: "/assets/image 18 (1).png",
+    icon: "/assets/tent 1.png",
     discount: "20",
   },
   {
@@ -286,7 +303,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "1",
       occupants: "2-4",
     },
-    image: "https://example.com/image16.jpg",
+    image: "/assets/image 2.png",
+    icon: "/assets/treehouse (1) 1.png",
     discount: "25",
   },
   {
@@ -304,7 +322,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "3",
       occupants: "6-8",
     },
-    image: "https://example.com/image17.jpg",
+    image: "/assets/image 16.png",
+    icon: "/assets/palm-tree 1.png",
     discount: "30",
   },
   {
@@ -322,7 +341,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "3",
       occupants: "4-5",
     },
-    image: "https://example.com/image18.jpg",
+    image: "assets/image 2 (1).png",
+    icon: "/assets/villa 1.png",
     discount: "",
   },
   {
@@ -340,7 +360,8 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "5",
       occupants: "8-10",
     },
-    image: "https://example.com/image19.jpg",
+    image: "/assets/image 13.png",
+    icon: "/assets/palm-tree 1.png",
     discount: "60",
   },
   {
@@ -358,7 +379,14 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
       shower: "3",
       occupants: "4-5",
     },
-    image: "https://example.com/image20.jpg",
+    image: "/assets/image 13.png",
+    icon: "/assets/vacations 1.png",
     discount: "",
   },
 ];
+
+export const HERO_IMAGE = "/assets/Image1.png";
+export const logo: ImagesProp = {
+  logo: "/assets/Vector(1).png",
+  alt: "ALX",
+};

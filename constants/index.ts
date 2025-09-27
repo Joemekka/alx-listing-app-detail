@@ -386,6 +386,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
 ];
 
 export const HERO_IMAGE = "/assets/Image1.png";
+
 export const logo: ImagesProp = {
   logo: "/assets/Vector(1).png",
   alt: "ALX",

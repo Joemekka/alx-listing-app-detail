@@ -6,7 +6,9 @@ export interface PropertyProps {
     country: string;
   };
   rating: number;
+  comment: string;
   category: string[];
+  description: string;
   price: number;
   offers: {
     bed: string;

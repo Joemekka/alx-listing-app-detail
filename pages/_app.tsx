@@ -1,5 +1,5 @@
 import type { AppProps } from "next/app";
-import Layout from "@/components/layout/Layout";
+import Layout from "@/components/layouts/Layout";
 import { Quicksand } from "next/font/google";
 
 import "@/styles/globals.css";
